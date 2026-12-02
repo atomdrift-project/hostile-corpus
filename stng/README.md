@@ -46,6 +46,7 @@ macOS Mach-O malware, thin and universal.
 | `macho/go_reflection_tags_minirat_arm64.macho` | `0a8ab3d16b12d3a453ee5a3208fe04744ad54514ef8ea27bb8fe32679efad270` | [go_reflection_tags_minirat_arm64.md](macho/go_reflection_tags_minirat_arm64.md) |
 | `macho/libffmpeg_3cx_x64_xor` | `87c5d0c93b80acf61d24e7aaf0faae231ab507ca45483ad3d441b5d1acebc43c` | *not recorded* |
 | `macho/rust_heap_xor_installer_universal.macho` | `78371a85a51dee581823243272525e119ce88255e2ad75bc5980870681999970` | [rust_heap_xor_installer_universal.md](macho/rust_heap_xor_installer_universal.md) |
+| `macho/swift_keystream_hijacker_universal.macho` | `34ffc008c48aefd1180a04b54596998a846edb9263965b4d95fb60bcf63948e2` | [swift_keystream_hijacker_universal.md](macho/swift_keystream_hijacker_universal.md) |
 | `macho/wallet_report_objc` | `19a2398bb4ff5cd4d7ab1a822fedf2ac379d09b0abce5606b80e5c736a9887ff` | *not recorded* |
 | `macho/xor_fat_dropper.macho` | `30c99015f9c432604d8a8206ce8dcb4fba7866b062e5bd1a8f0adb88fba8807c` | [xor_fat_dropper.md](macho/xor_fat_dropper.md) |
 
@@ -60,11 +61,13 @@ Payloads extracted from malicious NSIS installers.
 
 ## pe/
 
-Windows PE malware: loaders, a downloader DLL, ransomware and a proxy tool.
+Windows PE malware: loaders, a downloader DLL, ransomware, a proxy tool and a RAT.
 
 | File | SHA-256 | Origin |
 |---|---|---|
 | `pe/goodboy-stage-01.exe` | `c2b32f6d7e706e143055a38ce5caee0bddc9524b28e560100dc0ed4369aa27f4` | *not recorded* |
+| `pe/protopterus_2024.exe` | `863281e75bea6b4651193a796f49d959cea1ab3ac9fe9316afc2045aa74572a6` | [protopterus.md](pe/protopterus.md) |
+| `pe/protopterus_2026.exe` | `3e99878c5b0db1c031a5bafe97986c274e34f207701da934d1a6889d6de6c3ca` | [protopterus.md](pe/protopterus.md) |
 | `pe/sorry_ransomware.exe` | `42a1aded85892a80c83f741a7ac00e7e75015166c3be0bae29d93d3a4714711d` | *not recorded* |
 | `pe/threadracer.exe` | `1533ea9aeeb2790b2fcf0629d9e9f9ad531000f2072c8e4e2077d461de15a3eb` | *not recorded* |
 | `pe/wizardnet_downloader.dll` | `7f947fc58357179a575e4f2521422dbd7b9eed6e1def1ff640c5002a413cc151` | *not recorded* |
